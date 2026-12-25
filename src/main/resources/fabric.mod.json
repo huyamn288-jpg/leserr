@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "orbital",
+  "version": "2.0.0",
+  "name": "Orbital Laser",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.orbital.OrbitalMod"],
+    "client": ["com.example.orbital.client.OrbitalClient"]
+  },
+  "mixins": [{ "config": "orbital.mixins.json", "environment": "client" }],
+  "depends": { "fabricloader": ">=0.19.5", "minecraft": "~26.3", "java": ">=25", "fabric-api": "*" }
+}
